@@ -21,4 +21,4 @@ links:
 
 Warpai is a native desktop terminal for coordinating CLI agents across shared projects and Git worktrees. Work is organized around tasks and agent handoffs, while each worktree keeps concurrent changes isolated.
 
-It is distributed as a macOS app through a Homebrew tap and GitHub releases.
+Warpai is available for macOS (Apple Silicon), Windows (x64), and Linux (x64 and ARM64) through GitHub Releases. The macOS app is also available through the Homebrew tap.

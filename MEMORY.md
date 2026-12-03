@@ -20,6 +20,7 @@
 - Research sources are ORCID `0000-0003-4153-9232` and Crossref metadata, captured on 2026-11-27. The page links each paper by DOI and lists the journal's formal publication year.
 - Media content is a manually curated selection from the public Bangumi account `othinus`. The snapshot date, collection counts, and full-index links are recorded on the page and must be updated together when refreshed. Counts come from the Bangumi API; book totals include volumes and series entries.
 - Project cards use verified websites before source links. `sticky` pins Warpai, EditaPlot for Mac / Parallels, and Long Night Engine; other cards sort by date. Fork projects (EditaPlot, Capslox) keep explicit upstream attribution in their body text.
+- For Warpai platform support, check the installer assets in the latest public GitHub release. The Homebrew tap is the macOS distribution channel.
 - Page content avoids runtime third-party API requests; all project, publication, and media links are static external links.
 
 ## Deployment

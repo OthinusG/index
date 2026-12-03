@@ -12,3 +12,6 @@ Simplified Chinese localization projects covering translation, text review, and 
 - [The Witch and the Hundred Knight](https://github.com/OthinusG/majo_hyaku_zh_localization) — Simplified Chinese localization for the PS3 Japanese release; the README records the final validation package.
 - [STAR OCEAN 4](https://github.com/OthinusG/so4_zh_localization) — Text alignment and Chinese proofreading for the PS3 and PC releases.
 - [Stranger of Sword City Revisited](https://github.com/OthinusG/sosc_revisited_zh_localization) — Simplified Chinese localization workspace for the Switch release.
+- [Phantom of Inferno](https://github.com/OthinusG/poi_zh_localization) — Simplified Chinese translation workspace for the PS2 first-print limited edition, focusing on new and revised text.
+- [Hyperdimension Neptunia](https://github.com/OthinusG/neptunia_zh_localization) — Simplified Chinese translation workspace for the original Japanese PS3 release, including text from patches and DLC labels.
+- [Sweet Legacy](https://github.com/OthinusG/sweet-legacy_zh_localization) — Simplified Chinese translation in progress, with proofreading and in-game validation still to come.
