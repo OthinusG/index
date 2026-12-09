@@ -1,6 +1,6 @@
 ---
 title: Warpai
-description: A native desktop terminal for coordinating CLI agents across shared projects and Git worktrees.
+description: A native GPU-accelerated terminal built around agent sessions, with project collaboration and isolated Git worktrees.
 date: 2026-11-27
 icon: terminal
 sticky: 3
@@ -19,6 +19,6 @@ links:
     kind: github
 ---
 
-Warpai is a native desktop terminal for coordinating CLI agents across shared projects and Git worktrees. Work is organized around tasks and agent handoffs, while each worktree keeps concurrent changes isolated.
+Warpai is a native GPU-accelerated terminal built around agent sessions. A shared project can run 20+ CLI agents with in-memory tracking, a guarded PTY, native MCP tools, and project communication, while a coordinator leads parallel development across isolated Git worktrees. The same agent, file, and review workflow extends to remote Linux, macOS, and Windows machines.
 
-Warpai is available for macOS (Apple Silicon), Windows (x64), and Linux (x64 and ARM64) through GitHub Releases. The macOS app is also available through the Homebrew tap.
+Warpai is local-first with no telemetry. It is available for macOS (Apple Silicon), Windows (x64), and Linux (x64 and ARM64) through GitHub Releases. The macOS app is also available through the Homebrew tap.
