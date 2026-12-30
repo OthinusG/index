@@ -163,8 +163,8 @@ text = [
 title = "I'm OthinusG"
 name = "OthinusG"
 body = [
-  "I study materials chemistry and build independent software.",
-  "This site collects publications, projects, notes, and a small shelf of games, screen works, and books.",
+  "I study polymer membranes and porous materials. I also build software and work on Simplified Chinese game translations.",
+  "Here you’ll find my publications, projects, notes, and a selection of games, anime, films, and books.",
 ]
 
 [config.home.latest]
